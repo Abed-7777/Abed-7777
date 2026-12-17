@@ -1,6 +1,6 @@
 # Hi there @👋 I'm Abed
-### @🐍 Python Learner |
-Aspiring Developer
+### @🐍 Python Learner | Aspiring Developer
+
 Welcome to my Github profile!
 I'm learning Python and continuously improving my programming skills through practice, exercises, and personal projects.
 
