@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there @👋 I'm Abed
+### @🐍 Python Learner |
+Aspiring Developer
+Welcome to my Github profile!
+I'm learning Python and continuously improving my programming skills through practice, exercises, and personal projects.
 
-<!--
-**Abed-7777/Abed-7777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### what I'm Learning
+- Python fundamentals
+- Variables and data types
+- Condition statements
+- Loops
+- Functions
+- Lists, Tuples, and Dictionaries
 
-Here are some ideas to get you started:
+### @📚 My Journey
+I'm building my programming knowledge step by step, from basic concepts to more advanced projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Thank you for visiting my profile! @😄
