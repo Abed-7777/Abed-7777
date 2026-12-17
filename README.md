@@ -1,5 +1,5 @@
-# Hi there @👋 I'm Abed
-### @🐍 Python Learner | Aspiring Developer
+# Hi there 👋 I'm Abed
+### 🐍 Python Learner | Aspiring Developer
 
 Welcome to my Github profile!
 I'm learning Python and continuously improving my programming skills through practice, exercises, and personal projects.
@@ -12,7 +12,7 @@ I'm learning Python and continuously improving my programming skills through pra
 - Functions
 - Lists, Tuples, and Dictionaries
 
-### @📚 My Journey
+### 📚 My Journey
 I'm building my programming knowledge step by step, from basic concepts to more advanced projects.
 
-Thank you for visiting my profile! @😄
+Thank you for visiting my profile! 😄
